@@ -1,0 +1,2 @@
+Dogecoin Network Only
+DK1n8Q9CeWrDMY3PdB7et6RNCaYiao8Hvt
